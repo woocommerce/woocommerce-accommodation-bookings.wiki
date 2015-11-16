@@ -11,7 +11,7 @@ Most data is stored in the normal bookings data (so the data is not "trapped" in
 You can also download a [zip file]() for this release if you don't use Git.
 You also need to be running [Bookings 1.9]() (via either Git or zip file).
 
-Please help make sure accommodations is stable by testing it. It might help to also spot check existing bookable products since there are changes in bookings core as well. Below are directions to guide you through testing each feature. Note: these are just meant to show you how to activate/try each feature -- it would be a good idea to also test other scenarios which might not be outlined below (or suggest new ones!)
+Please help make sure accommodations is stable by testing it. It might help to also spot check existing bookable products since there are changes in bookings core as well. Below are directions to guide you through testing each major feature. Note: these are just meant to show you how to activate/try each feature -- it would be a good idea to also test other scenarios which might not be outlined below (or suggest new ones!)
 
 ## Directions
 
