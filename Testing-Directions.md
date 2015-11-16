@@ -5,8 +5,10 @@ Using the [follow up post to the accommodations hangout](https://wooenterprise.w
 * A "night" duration. So Monday 16th - Tuesday 17th would be "1 night" instead of "2 days" and someone can book Tuesday 17th - Wednesday 18th.
 * A new pricing feature: instead of just adjusting the price (minus, plus, divide, multiply), a 5th type that allows you to "override" prices has been added. So you can easily set weekend rates for a hotel room without complicated math.
 
-You can also download a [zip file]() for this release if you don't use Git.
+An important notice about the accommodations extension:
+Most data is stored in the normal bookings data (so the data is not "trapped" inside accommodations). The plugin is mostly UI on top of the bookings structure/logic.
 
+You can also download a [zip file]() for this release if you don't use Git.
 You also need to be running [Bookings 1.9]() (via either Git or zip file).
 
 Please help make sure accommodations is stable by testing it. It might help to also spot check existing bookable products since there are changes in bookings core as well. Below are directions to guide you through testing each feature. Note: these are just meant to show you how to activate/try each feature -- it would be a good idea to also test other scenarios which might not be outlined below (or suggest new ones!)
@@ -14,3 +16,11 @@ Please help make sure accommodations is stable by testing it. It might help to a
 ## Directions
 
 ### Creating a bookable product
+* Go to "Add Product" under products.
+* Title the product something like "Standard Room, 1 King Bed".
+* Select "Accommodation product" from the product type drop down.
+* The "general" tab's settings should update.
+* Please customize and test the various settings (like requires confirmation, cancelation up to ___ before checkin) which all use booking core code.
+* Click under the availability tab. The UI here is mostly like the normal bookings UI. You can set when this room type is available and also set how many rooms are available in general. 
+* Click under the rates tab. This tab is different for accommodations, and allows you to easily set different room rates for different nights. Notice that you set prices per night instead of per day.
+* Make sure to set a price and you can create your product.
