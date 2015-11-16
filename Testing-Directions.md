@@ -31,5 +31,14 @@ Please help make sure accommodations is stable by testing it. It might help to a
 * Select the "Products" tab.
 * Select the "Accommodations" section.
 * Set your check-in/check-out times.
-* If you go to the product you created in the previous step, you should see a new info tab with the check-in/check-out information on it (like other hotel/accommodations sites do).
+* If you go to the product you created in the previous section, you should see a new info tab with the check-in/check-out information on it (like other hotel/accommodations sites do).
 * If you go through the purchase process, you should see the time information as part of your booking (right under the product title/price in both the order screen and your order email).
+
+### Night Duration
+* Go to the product page for the product you created in the first section.
+* Select a check-in date of December 2nd.
+* Select a check-out date of December 3rd.
+* Note that the booking cost should be x1 (NOT x2 like a booking product with days duration).
+* Click "book now".
+* View Cart.
+* Notice "Duration: 1 night" in the cart information.
