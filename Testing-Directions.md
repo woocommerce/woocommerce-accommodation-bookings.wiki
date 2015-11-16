@@ -23,7 +23,8 @@ Please help make sure accommodations is stable by testing it. It might help to a
 * Please customize and test the various settings (like requires confirmation, cancelation up to ___ before checkin) which all use booking core code.
 * Click under the availability tab. The UI here is mostly like the normal bookings UI. You can set when this room type is available and also set how many rooms are available in general. 
 * Click under the rates tab. This tab is different for accommodations, and allows you to easily set different room rates for different nights. Notice that you set prices per night instead of per day.
-* Make sure to set a price and you can create your product.
+* Set $89 for the price.
+* Create your product.
 
 ### Setting check-in/check-out times
 * v1 check-in/check-out settings are "property" wide.
@@ -42,3 +43,15 @@ Please help make sure accommodations is stable by testing it. It might help to a
 * Click "book now".
 * View Cart.
 * Notice "Duration: 1 night" in the cart information.
+
+### Room Pricing
+* Edit the product you created in the first section.
+* Go to the "rates" tab.
+* Select "range of nights during the week".
+* We want to set special weekend rates so select Friday & Saturday
+* Set the rate to $109. This is your weekend rate.
+* Save the product.
+* View your product on the front end.
+* Select a Thursday as your check-in and a Friday as your check-out. Note that the price is the standard $89.
+* Select a Friday as your check-in and a Saturday as your check-out. Note that the price is the weekend rate of $109.If you do a Friday to Sunday you will get $218. If you do Saturday to Monday however, you will get one weekend rate and one normal rate (total of $198).
+* You can also set pricing for months, custom date ranges, etc. Feel free to play with it.
