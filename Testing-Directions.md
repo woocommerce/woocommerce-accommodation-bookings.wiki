@@ -16,7 +16,7 @@ Please help make sure accommodations is stable by testing it. It might help to a
 ## Directions
 
 ### Creating a bookable product
-* Go to "Add Product" under products.
+* Go to "Add Product" under "Products".
 * Title the product something like "Standard Room, 1 King Bed".
 * Select "Accommodation product" from the product type drop down.
 * The "general" tab's settings should update.
@@ -24,3 +24,12 @@ Please help make sure accommodations is stable by testing it. It might help to a
 * Click under the availability tab. The UI here is mostly like the normal bookings UI. You can set when this room type is available and also set how many rooms are available in general. 
 * Click under the rates tab. This tab is different for accommodations, and allows you to easily set different room rates for different nights. Notice that you set prices per night instead of per day.
 * Make sure to set a price and you can create your product.
+
+### Setting check-in/check-out times
+* v1 check-in/check-out settings are "property" wide.
+* Go to "Settings" under "WooCommerce".
+* Select the "Products" tab.
+* Select the "Accommodations" section.
+* Set your check-in/check-out times.
+* If you go to the product you created in the previous step, you should see a new info tab with the check-in/check-out information on it (like other hotel/accommodations sites do).
+* If you go through the purchase process, you should see the time information as part of your booking (right under the product title/price in both the order screen and your order email).
