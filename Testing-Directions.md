@@ -15,7 +15,7 @@ Please help make sure accommodations is stable by testing it. It might help to a
 
 ## Directions
 
-### Creating a bookable product
+### Creating an accommodations bookable product
 * Go to "Add Product" under "Products".
 * Title the product something like "Standard Room, 1 King Bed".
 * Select "Accommodation product" from the product type drop down.
