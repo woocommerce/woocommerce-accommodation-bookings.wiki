@@ -13,6 +13,9 @@ You also need to be running [Bookings 1.9](https://github.com/woothemes/woocomme
 
 Please help make sure accommodations is stable by testing it. It might help to also spot check existing bookable products since there are changes in bookings core as well. Below are directions to guide you through testing each major feature. Note: these are just meant to show you how to activate/try each feature -- it would be a good idea to also test other scenarios which might not be outlined below (or suggest new ones!)
 
+## Preview Video
+https://cloudup.com/cnhSHQezlim
+
 ## Directions
 
 ### Creating an accommodations bookable product
