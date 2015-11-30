@@ -9,7 +9,7 @@ An important notice about the accommodations extension:
 Most data is stored in the normal bookings data (so the data is not "trapped" inside accommodations). The plugin is mostly UI on top of the bookings structure/logic.
 
 You can also download a [zip file](https://github.com/woothemes/woocommerce-accommodation-bookings/releases/tag/1.0.0-beta1) for this release if you don't use Git.
-You also need to be running [Bookings 1.9](https://github.com/woothemes/woocommerce-bookings/releases/tag/1.9.0-beta1) (via either Git or zip file).
+You also need to be running [Bookings 1.9](https://github.com/woothemes/woocommerce-bookings/releases/tag/1.9.0-beta3) (via either Git or zip file).
 
 Please help make sure accommodations is stable by testing it. It might help to also spot check existing bookable products since there are changes in bookings core as well. Below are directions to guide you through testing each major feature. Note: these are just meant to show you how to activate/try each feature -- it would be a good idea to also test other scenarios which might not be outlined below (or suggest new ones!)
 
