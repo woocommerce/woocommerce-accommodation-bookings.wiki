@@ -1,4 +1,16 @@
-User Type | Flow Area | Flow Name | Testing instructions | E2E Status
+User Type | Area | Flow Name | Testing instructions | E2E Status
 -- | -- | -- | -- | -- 
 Merchant | Installation | Can activate the plugin without any error | [Refer]() |  
-Merchant | Installation | Can see a message when the core plugin (WooCommece) is not active | [Refer]() |  
+Merchant | Installation | Can see a message when the core plugins WooCommerce & WooCommerce Booking are not active | [Refer]() |  
+Merchant | Product | Can create an Accommodation product | [Refer]() |  
+Marchant | Product | Verify Check-in and Check-out label on single accommodation product for user | [Refer]() |  
+Merchant | |  | [Refer]() |  
+Merchant | |  | [Refer]() |  
+Merchant | |  | [Refer]() |  
+Merchant | |  | [Refer]() |  
+Merchant | |  | [Refer]() |  
+Merchant | |  | [Refer]() |  
+Merchant | |  | [Refer]() |  
+
+
+
