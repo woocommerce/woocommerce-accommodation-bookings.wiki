@@ -63,5 +63,72 @@ A message should appear for the admin to activate the core plugin and there shou
 
 ***
 
+### Can create an Accommodation product
 
+Admin/Marchant can create an Accommodation Booking product. 
+
+
+
+**Steps:**
+
+1. Go to Dashboard > Products.
+1. Click Add New.
+1. Under Product Data, select Accommodation Product from the dropdown menu.
+1. Add the product title, description, and other required details.
+1. Add room rates.
+1. Publish the product.
+
+
+**Expected Results:**
+
+The product should be published successfully.
+The Check-in and Check-out labels should appear on the product page.
+
+***
+
+Verify Accommodation Time Setting -  Check-in and Check-out.
+
+
+ **Test Steps:**
+
+1. Go to WordPress Admin > Bookings > Settings > Accommodation
+2. Enter the check-in and check-out times. 
+3. Save Settings.
+4. Create an accommodation product 
+
+
+**Expected result-**
+
+1. Open the product in frontend and verify the Check-in and Check-out.
+1. Check-in and Check-out time should be same as set in plugin setting. 
+
+
+| BE Setting | FE |
+|--------|--------|
+| ![Screenshot 2023-08-31 at 7 33 50 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/c199bb25-8271-4662-aba1-75decc06d142)  | ![Screenshot 2023-08-31 at 7 36 11 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/3716c2e0-c52a-478d-bf2b-7de42d8ab679) |
+
+
+***
+
+
+
+### Verify labels 'Select check-in' and 'Select check-out' works expected. 
+
+**Test Steps -** 
+
+1. Create an accommodation booking product [follow](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows/_edit#can-create-an-accommodation-product)
+2. Open product 
+
+
+**Expected Result -** 
+
+1. Customer can see the 'Select check-in' label before selecting the check-in date. 
+2. After selecting the date for check-in, the customer sees label 'Select-out' label. 
+
+![Screenshot 2023-08-31 at 8 35 23 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/f2bf3282-d141-436a-a731-989b18e20411)
+
+![Screenshot 2023-08-31 at 8 35 01 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/fd902075-c638-44c1-81db-9367af02c62f)
+
+
+***
 
