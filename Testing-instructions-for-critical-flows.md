@@ -24,16 +24,16 @@ The plugin should install and activate without any errors or difficulties. There
 ***
 
 
-### Can see a message when the core plugin (WooCommerce) is not active
+### Can see a message when the core plugins WooCommerce & WooCommerce Booking are not active
 
-This plugin is an extension of WooCommerce so plugin should check the active status of WooCommerce when activating.
-If WooCommerce is not active, it should give Notice in the admin area to activate WooCommerce first.
+This plugin is an extension of WooCommerce and Booking so plugin should check the active status of WooCommerce and WooCommerce Booking when activating.
+If WooCommerce / WooCommerce Booking is not active, it should give notice in the admin area to activate WooCommerce / WooCommerce Booking first.
 
 **Test Steps:**
 
 1. Go to the Plugins section of the WordPress dashboard. 
 2. Deactivate WooCommerce if active.
-3. Activate the WooCommerce EU VAT Number plugin. 
+3. Activate the Accommodation plugin. 
 4. Check the header area of the dashboard. 
 5. Check the error log file
 
@@ -42,7 +42,6 @@ If WooCommerce is not active, it should give Notice in the admin area to activat
 
 A message should appear for the admin to activate the core plugin and there should not be any critical/fatal error in log file. 
 
-![Screenshot 2023-07-18 at 5 37 53 PM](https://github.com/woocommerce/woocommerce-eu-vat-number/assets/6384299/6efbea61-fcda-4520-9676-09fba828e25d)
 
 ***
 
@@ -51,5 +50,18 @@ A message should appear for the admin to activate the core plugin and there shou
  
 **Test Steps:**
 
-1. Go to WooCommerce > Settings > Tax and scroll down the page.
-1. Look ‘EU VAT Number Handling’ section.
+1. Go to WordPress Admin > Bookings > Settings > Accommodation
+2. Enter the check-in and check-out times. 
+3. Save Settings.
+
+**Expected Result-** 
+
+1. Check-in and check-out time fields should appear
+2. Admin should able to select time and save settings.
+
+![Screenshot 2023-08-31 at 6 16 52 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/2bc7837a-0c33-48b9-a708-6387c3cfe990)
+
+***
+
+
+
