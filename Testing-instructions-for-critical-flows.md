@@ -132,3 +132,65 @@ Verify Accommodation Time Setting -  Check-in and Check-out.
 
 ***
 
+### Verify Setting Minimum Nights Restriction - "Minimum number of nights allowed in a booking"
+
+**Test Steps:**
+
+1. Log in to the Booking Accommodation Product Setting.
+2. Navigate to "Minimum number of nights allowed in a booking."
+3. Set the "Minimum number of nights allowed in a booking" to a specific value, e.g., 2 nights.
+4. Save the changes.
+5. Attempt to make a booking for 1 night.
+6. Record the system's response.
+7. Attempt to make a booking for the configured minimum number of nights, e.g., 2 nights.
+8. Record the system's response.
+
+
+
+**Expected Results:**
+
+**For Step 5:**
+
+1. The system should display an error message indicating that the booking cannot be made for 1 night due to the minimum night restriction.
+2. The booking should not be allowed to proceed for 1 night.
+3. Message should appear like 'The minimum duration is 2 nights 
+
+**For Step 7:**
+
+1. The system should allow the booking to proceed for the configured minimum number of nights (2 nights).
+2. No error message related to minimum nights should be displayed.
+ 
+***
+
+### Verify Setting Maximum Nights Restriction "Maximum number of nights allowed in a booking" 
+
+**Test Steps:**
+
+1. Log in to the Booking Accommodation Product Setting 
+2. Navigate to  "Maximum number of nights allowed in a booking."
+3. Set the "Maximum number of nights allowed in a booking" to a specific value, e.g., 7 nights.
+4. Save the changes 
+5. Attempt to make a booking for this property for 10 nights.
+6. Record the system's response. 
+7. Attempt to make a booking configured a maximum number of nights, e.g., 7 nights.
+8. Record the system's response. 
+
+**Expected Results:**
+
+**For Step 5:**
+
+1. The system should display an error message indicating that the booking cannot be made for 10 nights due to the maximum nights restriction. E.g. The maximum duration is 7 nights
+2. The booking should not be allowed to proceed for 10 nights. 
+
+**For Step 7:**
+
+1. The system should allow the booking to proceed for the configured maximum number of nights (7 nights).
+2. No error message related to maximum nights should be displayed.
+
+***
+
+
+
+
+
+
