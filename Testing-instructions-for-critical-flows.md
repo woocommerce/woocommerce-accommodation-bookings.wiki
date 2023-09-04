@@ -189,6 +189,87 @@ Verify Accommodation Time Setting -  Check-in and Check-out.
 
 ***
 
+### Verify the Number of Rooms Availability
+
+**Test Steps:**
+
+1. Log in to the Booking Accommodation Product Setting.
+2. Navigate to the booking listing where you can configure the "Number of rooms available" in booking accommodation.
+3. Set the "Number of rooms available" to a specific value, e.g., 2 rooms.
+4. Save the changes to the property listing.
+5. Attempt to make 2 bookings for this product.
+6. Now again attempt to book more booking on same dates as booked in above steps.  
+
+**Expected Results:**
+
+After reaching the specified limit step-3, booking dates should be red and unbooakble. 
+
+![Screenshot 2023-09-04 at 8 35 21 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/9d9dcf34-af9c-42ab-95d9-c46dc9aecbdd)
+
+![Screenshot 2023-09-04 at 8 38 17 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/85f7d770-ae78-4d53-9905-7dfced9eb8fd)
+
+***
+
+### Verify Calendar DisplayMode  - Display Calendar on Click
+
+**Test Steps:**
+
+Access the Booking Form on the frontend.
+Ensure that the booking setting is configured to "Display Calendar on Click."
+Click on the date/month fields
+
+**Expected Result:**
+
+1. When the setting is configured to "Display Calendar on Click," the calendar should not be visible initially upon page load.
+2. Upon clicking, the calendar should open and become visible to the shopper in the frontend.
+
+***
+
+### Verify Calendar Display Mode Setting - Always Visible
+
+**Test Steps:**
+
+1. Access the Booking Form on the front end.
+2. Observe the calendar's behavior upon page load.
+
+
+**Expected Result:**
+
+
+The calendar should appear and be visible when the booking form page loads in the frontend.
+ 
+
+***
+
+### Verify Accommodation Booking Creation with Confirmation Setting
+
+**Test Steps:**
+
+1. Create an Accommodation Booking product.
+2. Fill in all the required details in the booking fields.
+3. Check the setting checkbox 'Requires confirmation?'
+4. Save all settings.
+
+**Expected Result:**
+
+1. The Accommodation booking product should be successfully created with the 'Requires confirmation?' setting enabled.
+2. When viewing the booking product in the frontend, there should be a 'Check Availability' button displayed below the calendar.
+
+***
+
+### Verify Accommodation Booking Process for Slot Requiring Confirmation
+
+**Test Steps:**
+
+As a shopper, attempt to accommodation book a slot that requires confirmation.
+
+**Expected Result:**
+
+1. The shopper should be able to select and book the slot that requires confirmation.
+2. The checkout page should clearly display that the booking is 'Subject to confirmation' and provide a 'Request Confirmation' button.  
+
+***
+
 
 
 
