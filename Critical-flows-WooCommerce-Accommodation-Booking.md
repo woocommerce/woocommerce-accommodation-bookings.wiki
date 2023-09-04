@@ -10,7 +10,9 @@ Merchant | |  | [Refer]() |
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
-Merchant | |  | [Refer]() |  
+Merchant |Product | Verify Setting Minimum Nights Restriction - "Minimum number of nights allowed in a booking"  | [Refer]() |  
+Merchant |Product | Verify Setting Maximum Nights Restriction "Maximum number of nights allowed in a booking" | [Refer]() |  
+
 
 
 
