@@ -290,6 +290,72 @@ Users should be able to cancel accommodation within a defined period by Admin.
 ***
 
 
+### To verify the maximum room availability setting.
+
+**Test Steps:**
+
+
+
+
+1. Navigate to the WooCommerce Accommodation Booking product settings.
+2. Find the "Availability" setting for the selected accommodation product.
+3. Select the "Number of Rooms Available" field.
+4. Enter a number into the available field (e.g., 2).
+5. Save the Setting
+6. Access the product on the front end.
+7. Book Rooms
+8. Add a room booking for a specific date range (e.g., 1 Jan to 3 Jan) to the cart.
+9. Try to book rooms for the same date range again.
+
+**Expected Results:**
+
+1. The room booking for the specified date range should be successfully added to the cart.
+
+2. After completing the second booking attempt for the same date range, the room should appear as "Non-available." 
+
+
+![Screenshot 2023-09-11 at 10 04 23 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/bb4c87b1-a405-44c8-b95c-cee66f123bff)
+
+***
+
+### Availability > Bookings Can Be Made Starting - Month/Week/Day - in the Future Setting
+
+To verify that the "Bookings Can Be Made Starting" setting correctly defines when room bookings should become available for booking in the future.
+
+**Test Steps:**
+
+1. Go to the availability setting.
+2. Input a positive number (e.g., 1) in the provided field.
+3. Select Month/Week/Day from the dropdown menu.
+4. Save the settings.
+
+**Expected Result:**
+
+1. After completing step 4, the room should be available for booking starting from 1 month/week/day in the future. 
+2. For example, if today is 1 July, the room should become available for booking from 1 August.
+
+***
+
+### Availability > Booking Can Be Booked Till Setting
+
+To verify that the "Booking Can Be Booked Till" setting correctly defines until when room bookings can be made in the future.
+
+**Test Steps:**
+
+1. Go to the availability settings.
+2. Input a positive number (e.g., 1) in the provided field.
+3. Select Month/Week/Day from the dropdown menu.
+4. Save the settings.
+
+**Expected Result:**
+
+1. After completing step 4, the room should be available for booking until 1 month/week/day in the future.
+2. For example, if today is 1 July, the room should be available for booking till 1 August.
+
+***
+
+
+
 
 
 
