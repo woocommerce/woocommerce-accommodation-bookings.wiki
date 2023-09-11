@@ -271,6 +271,27 @@ As a shopper, attempt to accommodation book a slot that requires confirmation.
 ***
 
 
+### Check for "Can be cancelled" Setting
+
+After selecting the option “Can be cancelled?“, two fields appear that allow you to choose how many Minutes/Hours/Days/Months prior to the start date customers can cancel a booking.
+
+**Steps:**
+
+1. Check the box for "Can be canceled" + Value + Duration Month(s) / Day(s) / Hours(s) / Minute(s) + before check-in
+1. Book the product
+1. Go to My booking listing on the My Account page
+1. Try to cancel the booking.
+
+
+**Expected Result -** 
+
+Users should be able to cancel accommodation within a defined period by Admin. 
+
+***
+
+
+
+
 
 
 
