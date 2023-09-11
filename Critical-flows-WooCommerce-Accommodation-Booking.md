@@ -11,11 +11,14 @@ Merchant | Product | Verify the Number of Rooms Availability | [Refer](https://g
 Merchant |Product | Verify Calendar DisplayMode - Display Calendar on Click | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-calendar-displaymode----display-calendar-on-click) |  
 Merchant | Product| Verify Calendar Display Mode Setting - Always Visible | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-calendar-display-mode-setting---always-visible) |  
 Merchant |Product | Verify Accommodation Booking Creation with Confirmation Setting | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-creation-with-confirmation-setting) |  
-Merchant | Product | Verify Accommodation Booking Process for Slot Requiring Confirmation | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-process-for-slot-requiring-confirmation) |  
+Merchant | Product | Verify Accommodation Booking Process for Slot Requiring Confirmation | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-process-for-slot-requiring-confirmation) | 
+Marchant | Product| Check for "Can be cancelled" Setting | [Refer]() 
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
+
+
 
 
 
