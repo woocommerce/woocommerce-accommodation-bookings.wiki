@@ -12,8 +12,10 @@ Merchant |Product | Verify Calendar DisplayMode - Display Calendar on Click | [R
 Merchant | Product| Verify Calendar Display Mode Setting - Always Visible | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-calendar-display-mode-setting---always-visible) |  
 Merchant |Product | Verify Accommodation Booking Creation with Confirmation Setting | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-creation-with-confirmation-setting) |  
 Merchant | Product | Verify Accommodation Booking Process for Slot Requiring Confirmation | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-process-for-slot-requiring-confirmation) | 
-Marchant | Product| Check for "Can be cancelled" Setting | [Refer]() 
-Merchant | |  | [Refer]() |  
+Marchant | Product| Check for "Can be cancelled" Setting | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#check-for-can-be-cancelled-setting) 
+Merchant | Product | To verify the maximum room availability setting.  | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#to-verify-the-maximum-room-availability-setting) |  
+Merchant |Product | Availability > Bookings Can Be Made Starting - Month/Week/Day - in the Future Setting | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#availability--bookings-can-be-made-starting---monthweekday---in-the-future-setting) |  
+Merchant |Product | Availability > Booking Can Be Booked Till Setting  | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#availability--booking-can-be-booked-till-setting) |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
