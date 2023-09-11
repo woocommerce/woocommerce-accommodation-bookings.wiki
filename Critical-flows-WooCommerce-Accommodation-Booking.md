@@ -1,17 +1,22 @@
 User Type | Area | Flow Name | Testing instructions | E2E Status
 -- | -- | -- | -- | -- 
-Merchant | Installation | Can activate the plugin without any error | [Refer]() |  
-Merchant | Installation | Can see a message when the core plugins WooCommerce & WooCommerce Booking are not active | [Refer]() |  
-Merchant | Product | Can create an Accommodation product | [Refer]() |  
-Marchant | Product | Verify Check-in and Check-out label on single accommodation product for user | [Refer]() |  
+Merchant | Installation | Verify Plugin Activation Without Errors | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#plugin-activation-without-errors) |  
+Merchant | Installation | Verify can see a message when the core plugins WooCommerce & WooCommerce Booking are not active | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#can-see-a-message-when-the-core-plugins-woocommerce--woocommerce-booking-are-not-active) |  
+Merchant | Setup | Verify Plugin Setup and Configuration Screen  | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#plugin-setup-and-configuration-screen) |  
+Merchant | Product | Can create an Accommodation product | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#can-create-an-accommodation-product)|  
+Customer | Product | Verify labels 'Select check-in' and 'Select check-out' works expected.| [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-labels-select-check-in-and-select-check-out-works-expected) |  
+Merchant |Product | Verify Setting Minimum Nights Restriction - "Minimum number of nights allowed in a booking" | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-setting-minimum-nights-restriction---minimum-number-of-nights-allowed-in-a-booking) |  
+Merchant | Product  | Verify Setting Maximum Nights Restriction "Maximum number of nights allowed in a booking" | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-setting-maximum-nights-restriction-maximum-number-of-nights-allowed-in-a-booking) |  
+Merchant | Product | Verify the Number of Rooms Availability | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-the-number-of-rooms-availability) |  
+Merchant |Product | Verify Calendar DisplayMode - Display Calendar on Click | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-calendar-displaymode----display-calendar-on-click) |  
+Merchant | Product| Verify Calendar Display Mode Setting - Always Visible | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-calendar-display-mode-setting---always-visible) |  
+Merchant |Product | Verify Accommodation Booking Creation with Confirmation Setting | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-creation-with-confirmation-setting) |  
+Merchant | Product | Verify Accommodation Booking Process for Slot Requiring Confirmation | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-process-for-slot-requiring-confirmation) |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
 Merchant | |  | [Refer]() |  
-Merchant | |  | [Refer]() |  
-Merchant | |  | [Refer]() |  
-Merchant |Product | Verify Setting Minimum Nights Restriction - "Minimum number of nights allowed in a booking"  | [Refer]() |  
-Merchant |Product | Verify Setting Maximum Nights Restriction "Maximum number of nights allowed in a booking" | [Refer]() |  
+
 
 
 
