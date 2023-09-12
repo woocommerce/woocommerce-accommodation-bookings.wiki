@@ -19,6 +19,7 @@ Merchant |Product | Availability > Booking Can Be Booked Till Setting  | [Refer]
 Merchant | Product | Verify Rate Setting should work as expected | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking) |  
 Merchant | Product | Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of certain night'. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking-with-range-types-with-range-type-range-of-certain-night) |  
 Merchant |Product | Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of months'. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking-with-range-types-with-range-type-range-of-months) | 
+Marchant/Customer | Order Flow | Verify Booking Details Check-In and Check-Out Date and Time Display. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-booking-details-check-in-and-check-out-date-and-time-display)
 
 
 
