@@ -16,9 +16,9 @@ Marchant | Product| Check for "Can be cancelled" Setting | [Refer](https://githu
 Merchant | Product | To verify the maximum room availability setting.  | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#to-verify-the-maximum-room-availability-setting) |  
 Merchant |Product | Availability > Bookings Can Be Made Starting - Month/Week/Day - in the Future Setting | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#availability--bookings-can-be-made-starting---monthweekday---in-the-future-setting) |  
 Merchant |Product | Availability > Booking Can Be Booked Till Setting  | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#availability--booking-can-be-booked-till-setting) |  
-Merchant | |  | [Refer]() |  
-Merchant | |  | [Refer]() |  
-Merchant | |  | [Refer]() |  
+Merchant | Product | Verify Rate Setting should work as expected | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking) |  
+Merchant | Product | Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of certain night'. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking-with-range-types-with-range-type-range-of-certain-night) |  
+Merchant | | Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of months'. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking-with-range-types-with-range-type-range-of-months) | 
 
 
 
