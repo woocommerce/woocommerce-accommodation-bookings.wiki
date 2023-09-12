@@ -468,3 +468,27 @@ Navigate to the front-end booking page for the same product.
 - The check-in date and time are displayed correctly, matching the checkout page.
 - The check-out date and time are displayed correctly, matching the checkout page.
 
+***
+
+### Verify Accommodation Booking Details in Confirmation Emails
+
+
+**Test Steps:**
+
+1. Complete a booking for accommodation products.
+3. Verify that the booking process is successful and a confirmation email is sent to the customer. 
+5. Access the customer's email inbox and open the confirmation email.
+
+
+**Expected Results:**
+
+For Customer's and Admin's Confirmation Email:
+
+In the confirmation email, verify that:
+
+- The check-in date and time match the booking details.
+- The check-out date and time match the booking details.
+- The total cost of the booking matches the booking details.
+
+***
+
