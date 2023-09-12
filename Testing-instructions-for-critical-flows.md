@@ -354,11 +354,85 @@ To verify that the "Booking Can Be Booked Till" setting correctly defines until 
 
 ***
 
+### Verify 'Rates' Setting for Accommodation Booking
+
+Ensure that the 'Standard room rate' and 'Display Cost' fields are correctly saved and displayed on the front-end. Verify that the displayed prices are consistent with the values set during the test execution.
 
 
 
 
+**Test Steps:**
 
+1. Navigate to the product editing page.
+2. Locate the 'Standard room rate' setting.
+3. Enter the value "200" in the 'Standard room rate' field.
+4. Locate the 'Display Cost' setting.
+5. Enter the value "250" in the 'Display Cost' field.
+6. Save the product changes.
+7. Navigate to the front-end booking page for the same product.
+
+**Expected Results:**
+
+1. On the front-end booking page, verify that:
+- The price label under 'From xx per night' above the calendar displays the value set in the 'Display Cost' field, which should be "250".
+2. On the front-end booking page, verify that:
+- The per-day room cost should be displayed, and it should match the value set under 'Standard room rate', which should be "200".
+
+
+
+
+![Screenshot 2023-09-12 at 1 23 37 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/bc02c812-dde8-4fed-8445-e68ee20c8ae2)
+
+
+![Screenshot 2023-09-12 at 1 24 25 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/8ff43641-8bfe-4a12-89a8-3e6db7a5bbaa)
+
+***
+
+### Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of certain night'. 
+
+**Test Steps:**
+
+1. Navigate to the product editing page.
+2. Locate the 'Standard room rate' setting.
+3. Enter the value "200" in the 'Standard room rate' field.
+4. Locate the 'Display Cost' setting.
+5. Enter the value "250" in the 'Display Cost' field.
+6. Configure the Range Type as "Range of certain night."
+7. Define a range for certain nights from date picker. 
+8. Save the product changes.
+9. Navigate to the front-end booking page for the same product. 
+
+**Expected Results:**
+
+- On the front-end booking page, verify that:
+The price label under 'From xx per night' above the calendar displays the value set in the 'Display Cost' field, which should be "250."
+- On the front-end booking page, verify that:
+The per-day room cost should be displayed, and it should match the value set under 'Standard room rate', which should be "200."
+- Verify that the range specified for certain nights is correctly applied, and the price for the specified number of nights is calculated correctly.
+
+***
+
+![Screenshot 2023-09-12 at 1 43 54 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/f333fbd7-948e-4f58-b801-6ae26fef48f2)
+
+![Screenshot 2023-09-12 at 1 44 13 PM](https://github.com/woocommerce/woocommerce-accommodation-bookings/assets/6384299/55aa29c5-1970-4fe6-b5c3-1d8ad2b97ccd)
+
+***
+
+### Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of months'. 
+
+Navigate back to the product editing page.
+Change the Range Type to "Range of months."
+Define a range for a certain number of months (e.g., September and October to 600). 
+Save the product changes.
+Navigate to the front-end booking page for the same product.
+
+**Expected Results (Monthly Range):**
+
+- Verify that the range specified for a certain number of months is correctly applied, and the price for the specified number of months is calculated correctly.
+- For example- Rooms from the month of September and October should have cost 600.
+- Rooms except Sep, and Oct should have cost from 'Standard Room Rate' or any other range type if specified. 
+
+***
 
 
 
