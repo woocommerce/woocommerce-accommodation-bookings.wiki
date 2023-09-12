@@ -435,4 +435,36 @@ Navigate to the front-end booking page for the same product.
 ***
 
 
+### Verify Booking Details Check-In and Check-Out Date and Time Display. 
+
+
+**Test Steps:**
+
+1. Navigate to the cart page where the selected accommodation booking is displayed.
+2. Locate and verify the check-in date and time displayed in the cart.
+3. Locate and verify the check-out date and time displayed in the cart.
+4. Proceed to the checkout page.
+5. Locate and verify the check-in date and time displayed on the checkout page.
+6. Locate and verify the check-out date and time displayed on the checkout page.
+7. Complete the booking by providing necessary information and confirming the booking.
+8. Verify the thank you page for the booking confirmation.
+9. Locate and verify the check-in date and time displayed on the thank you page.
+10. Locate and verify the check-out date and time displayed on the thank you page.
+
+**Expected Results:**
+
+**On the cart page, verify that:**
+
+- The check-in date and time are displayed correctly according to the user's selection.
+- The check-out date and time are displayed correctly according to the user's selection.
+
+**On the checkout page, verify that:**
+
+- The check-in date and time are displayed correctly, matching the cart page.
+- The check-out date and time are displayed correctly, matching the cart page.
+
+**On the thank you page, verify that:**
+
+- The check-in date and time are displayed correctly, matching the checkout page.
+- The check-out date and time are displayed correctly, matching the checkout page.
 
