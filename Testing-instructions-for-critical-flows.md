@@ -267,6 +267,10 @@ As a shopper, attempt to accommodation book a slot that requires confirmation.
 
 1. The shopper should be able to select and book the slot that requires confirmation.
 2. The checkout page should clearly display that the booking is 'Subject to confirmation' and provide a 'Request Confirmation' button.  
+3. Email to admin contains a confirmation link
+4. Upon confirmation, customer is emailed a second time. The text includes a link to pay for the booking
+5. Link takes customer to page requesting credit card details
+6. Upon payment, the booking is marked paid in the admin
 
 ***
 
