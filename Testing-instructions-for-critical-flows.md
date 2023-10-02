@@ -86,7 +86,7 @@ The Check-in and Check-out labels should appear on the product page.
 
 ***
 
-Verify Accommodation Time Setting -  Check-in and Check-out.
+### Verify Accommodation Time Setting -  Check-in and Check-out.
 
 
  **Test Steps:**
