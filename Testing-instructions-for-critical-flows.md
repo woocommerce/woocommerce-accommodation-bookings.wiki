@@ -477,3 +477,22 @@ In the confirmation email, verify that:
 
 ***
 
+### Use Case: Verify Accommodation Booking Product Availability on Bookings Calendar Block.
+
+**Test Steps:**
+
+1. Create an accommodation product for some days (e.g. 7 days).
+2. Add the Booking Calendar block to a page and select the above accommodation product.
+2. Make a booking for the accommodation product.
+3. Open the Booking Calendar block page in FE
+4. Check the availability of the product. 
+
+**Expected Result:**
+
+- When viewing the Booking Calendar block, the days that have already been booked for the accommodation product should be marked as unavailable.
+- The booked days should not be selectable for further bookings.
+- Customers should not be able to book the already booked days, and a clear indication should be provided that these days are unavailable for booking.
+
+***
+
+
