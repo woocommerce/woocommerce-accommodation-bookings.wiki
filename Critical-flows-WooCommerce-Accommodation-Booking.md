@@ -20,6 +20,8 @@ Merchant | Product | Verify 'Rates' Setting for Accommodation Booking with Range
 Merchant |Product | Verify 'Rates' Setting for Accommodation Booking with Range Types with Range Type 'Range of months'. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-rates-setting-for-accommodation-booking-with-range-types-with-range-type-range-of-months) | ✅
 Marchant/Customer | Order Flow | Verify Booking Details Check-In and Check-Out Date and Time Display. | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-booking-details-check-in-and-check-out-date-and-time-display) | ✅
 Marchant / Customer | Order and emails | Verify Accommodation Booking Details in Confirmation Emails | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-accommodation-booking-details-in-confirmation-emails) | ✅
+Marchant / Customer | Compat with Availability Block | Use Case: Verify Accommodation Booking Product Availability on Bookings Calendar Block | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#use-case-verify-accommodation-booking-product-availability-on-bookings-calendar-block) | -- 
+
 
 
 
