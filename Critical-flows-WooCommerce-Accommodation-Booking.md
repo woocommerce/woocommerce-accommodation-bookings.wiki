@@ -1,7 +1,7 @@
 User Type | Area | Flow Name | Testing instructions | E2E Status
 -- | -- | -- | -- | -- 
 Merchant | Installation | Verify Plugin Activation Without Errors | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#plugin-activation-without-errors) |✅ 
-Merchant | Installation | Verify can see a message when the core plugins WooCommerce & WooCommerce Booking are not active | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#can-see-a-message-when-the-core-plugins-woocommerce--woocommerce-booking-are-not-active) |✅  
+Merchant | Installation | Verify dependent plugin 'Require' functionality when the core plugin 'WooCommerce' and 'Booking' is not active | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-dependent-plugin-require-functionality-when-the-core-plugin-woocommerce-and-booking-is-not-active) | N/A   
 Merchant | Setup | Verify Plugin Setup and Configuration Screen  | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#plugin-setup-and-configuration-screen) |✅ 
 Merchant | Product | Can create an Accommodation product | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#can-create-an-accommodation-product)|✅ 
 Customer | Product | Verify labels 'Select check-in' and 'Select check-out' works expected.| [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#verify-labels-select-check-in-and-select-check-out-works-expected) |✅  
