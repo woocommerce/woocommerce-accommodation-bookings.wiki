@@ -23,24 +23,22 @@ The plugin should install and activate without any errors or difficulties. There
 
 ***
 
+### Verify dependent plugin 'Require' functionality when the core plugin 'WooCommerce' and 'Booking' is not active
 
-### Can see a message when the core plugins WooCommerce & WooCommerce Booking are not active
-
-This plugin is an extension of WooCommerce and Booking so plugin should check the active status of WooCommerce and WooCommerce Booking when activating.
-If WooCommerce / WooCommerce Booking is not active, it should give notice in the admin area to activate WooCommerce / WooCommerce Booking first.
+This plugin is an extension of WooCommerce, plugin should check the active status of WooCommerce and Booking when activating.
+If required plugins are not active, the 'Activate' button should be disabled. 
 
 **Test Steps:**
 
 1. Go to the Plugins section of the WordPress dashboard. 
-2. Deactivate WooCommerce if active.
-3. Activate the Accommodation plugin. 
-4. Check the header area of the dashboard. 
-5. Check the error log file
-
+2. Deactivate WooCommerce or Booking if active.
+3. Try to activate this extension. 
 
 **Expected Result-** 
 
-A message should appear for the admin to activate the core plugin and there should not be any critical/fatal error in log file. 
+1. The Plugin 'Activate' button should be disabled, and the admin should not be able to activate the plugin.
+2. A notice 'This plugin cannot be activated because required plugins are missing or inactive.' below the plugin should appear. 
+
 
 
 ***
