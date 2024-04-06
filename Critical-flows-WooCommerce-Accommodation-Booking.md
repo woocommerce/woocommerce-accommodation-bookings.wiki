@@ -1,3 +1,5 @@
+#### The Critical Flows are documented using the Storefront theme. However, if the flow pertains to Blocks, such as the Block Checkout or Block Cart page, please switch to the Twenty-Twenty Four theme for testing or executing these flows.
+
 User Type | Area | Flow Name | Testing instructions | E2E Status
 -- | -- | -- | -- | -- 
 Merchant | Installation | Verify Plugin Activation Without Errors | [Refer](https://github.com/woocommerce/woocommerce-accommodation-bookings/wiki/Testing-instructions-for-critical-flows#plugin-activation-without-errors) |✅ 
