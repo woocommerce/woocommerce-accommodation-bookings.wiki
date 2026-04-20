@@ -189,17 +189,17 @@ The Check-in and Check-out labels should appear on the product page.
 
 
 
-### Verify Calendar DisplayMode  - Display Calendar on Click
+### Verify Calendar DisplayMode  - Display calendar on click or focus
 
 **Test Steps:**
 
 Access the Booking Form on the frontend.
-Ensure that the booking setting is configured to "Display Calendar on Click."
+Ensure that the booking setting is configured to "Display calendar on click or focus."
 Click on the date/month fields
 
 **Expected Result:**
 
-1. When the setting is configured to "Display Calendar on Click," the calendar should not be visible initially upon page load.
+1. When the setting is configured to "Display calendar on click or focus," the calendar should not be visible initially upon page load.
 2. Upon clicking, the calendar should open and become visible to the shopper in the frontend.
 
 ***
